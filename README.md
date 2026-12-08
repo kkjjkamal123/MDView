@@ -42,11 +42,11 @@ Grab the installer for your platform from the
 | Platform | File | Notes |
 |---|---|---|
 | macOS 27 or later (Apple silicon) | `MDView-1.5.0.dmg` | Open the disk image and drag MDView to Applications |
-| Windows 10/11 (64-bit) | `MDView-Setup-1.1.0-x64.exe` | Recommended for most PCs |
-| Windows on ARM | `MDView-Setup-1.1.0-arm64.exe` | Surface Pro X, Snapdragon laptops |
-| Windows (either) | `MDView-Setup-1.1.0.exe` | Universal installer, both architectures |
-| Windows, no install | `MDView-Portable-1.1.0.exe` | Runs from a USB stick, writes no registry keys |
-| Linux (64-bit) | `mdview-1.1.0.tar.gz` | Extract and run `./mdview` |
+| Windows 10/11 (64-bit) | `MDView-Setup-1.2.0-x64.exe` | Recommended for most PCs |
+| Windows on ARM | `MDView-Setup-1.2.0-arm64.exe` | Surface Pro X, Snapdragon laptops |
+| Windows (either) | `MDView-Setup-1.2.0.exe` | Universal installer, both architectures |
+| Windows, no install | `MDView-Portable-1.2.0.exe` | Runs from a USB stick, writes no registry keys |
+| Linux (64-bit) | `mdview-1.2.0.tar.gz` | Extract and run `./mdview` |
 
 > **Windows SmartScreen** may warn on first run because the installer is not
 > code-signed with a paid certificate. Choose *More info → Run anyway*.
@@ -242,7 +242,7 @@ Drop a `.css` file into the themes folder and it becomes a theme, selectable
 from *View → Theme*. Edit the file in any editor and the window restyles as
 you save — no restart, no reload.
 
-MDView ships with **Sepia**, **Nord**, **High Contrast** and **Wide Serif**,
+MDView ships with **Sepia**, **Nord**, **High Contrast**, **Terminal** and **Wide Serif**,
 plus a README in the folder explaining the design tokens. Overriding a handful
 of variables is usually all it takes:
 

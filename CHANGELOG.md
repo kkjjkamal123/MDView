@@ -14,6 +14,10 @@ All notable changes to MDView for Mac.
 
 The Android app (1.3.0) gets the same theme, with matching app colours.
 
+The Windows and Linux app (1.2.0) gets it too, as a theme in *View → Theme*.
+Existing Windows installs update to it automatically; a themes folder from
+1.1.0 gains `terminal.css` and keeps everything else as you left it.
+
 ## 1.4.0 (build 3) — 2026-12-08
 
 ### New

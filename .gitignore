@@ -12,3 +12,4 @@ MDView.xcodeproj/
 .claude/
 MDViewQuickLook/
 release/*.dmg
+windows/
