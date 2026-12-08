@@ -41,7 +41,7 @@ Grab the installer for your platform from the
 
 | Platform | File | Notes |
 |---|---|---|
-| macOS 27 or later (Apple silicon) | `MDView-1.4.0.dmg` | Open the disk image and drag MDView to Applications |
+| macOS 27 or later (Apple silicon) | `MDView-1.5.0.dmg` | Open the disk image and drag MDView to Applications |
 | Windows 10/11 (64-bit) | `MDView-Setup-1.1.0-x64.exe` | Recommended for most PCs |
 | Windows on ARM | `MDView-Setup-1.1.0-arm64.exe` | Surface Pro X, Snapdragon laptops |
 | Windows (either) | `MDView-Setup-1.1.0.exe` | Universal installer, both architectures |
@@ -63,7 +63,7 @@ opened by double-clicking them (on the Mac: `.md`, `.markdown`, `.mdown`,
 
 ## MDView for Mac
 
-Version 1.4.0 is a native macOS app, written from the ground up in SwiftUI.
+Version 1.5.0 is a native macOS app, written from the ground up in SwiftUI.
 It looks and behaves like the apps that ship with your Mac, and it is built to
 sit open all day: at idle it uses no CPU at all.
 
@@ -85,7 +85,7 @@ sit open all day: at idle it uses no CPU at all.
 - **Live reload** — when another app saves the file, MDView updates at once;
   if you have unsaved edits it asks whether to reload or keep them
 - **Reading position** — each document reopens at the section you were reading
-- **Six themes** — System, Light, Dark, Sepia, Nord and High Contrast — plus
+- **Seven themes** — System, Light, Dark, Sepia, Nord, High Contrast and Terminal — plus
   three typefaces and four page widths, in a standard Settings window
 - **Export as PDF** (paginated), **Export as HTML** (a single self-contained
   file with images, diagrams and maths embedded), **Print** and **Share**

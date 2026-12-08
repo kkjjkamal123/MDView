@@ -2,6 +2,18 @@
 
 All notable changes to MDView for Mac.
 
+## 1.5.0 (build 4) — 2026-12-08
+
+### New
+- **Terminal theme**: a dark theme that colours by meaning, like a terminal
+  UI. Headings and list bullets are warm orange, **bold** is bright white,
+  `inline code` is soft blue, links are blue and *italics* are pale amber.
+  Body text stays neutral, so long documents stay easy to read. Callouts,
+  highlights, diffs, code and diagrams follow the theme. Choose it in
+  Settings → Theme; your files need no changes.
+
+The Android app (1.3.0) gets the same theme, with matching app colours.
+
 ## 1.4.0 (build 3) — 2026-12-08
 
 ### New

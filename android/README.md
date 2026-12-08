@@ -6,7 +6,7 @@ code look identical on both, and engine fixes land in both apps at once.
 
 ## Install
 
-Sideload `release/MDView-1.2.1.apk` (Android 8.0 or later, about 5 MB). It is signed with a debug key,
+Sideload `release/MDView-1.3.0.apk` (Android 8.0 or later, about 5 MB). It is signed with a debug key,
 so Android asks you to allow installs from the app you open it with. For the Play Store, sign it with
 a real upload key.
 
@@ -19,7 +19,7 @@ a real upload key.
   - local images, video and audio.
 - **Opens files from anywhere**: Open…, Open Folder…, or "Open with MDView" from Files, Drive, mail and chat apps. Text shared to MDView opens as a new document.
 - **Sidebar** (☰): an outline that follows your reading, the folder's files with recents, and search across every file in the folder.
-- **Reading**: six themes (System, Light, Dark, Sepia, Nord, High Contrast), three fonts, four page widths and text size, all in the **Aa** sheet. Also find in document, next and previous section, and the reading position is remembered for each document.
+- **Reading**: seven themes (System, Light, Dark, Sepia, Nord, High Contrast, Terminal), three fonts, four page widths and text size, all in the **Aa** sheet. Also find in document, next and previous section, and the reading position is remembered for each document.
 - **Editing**:
   - an editor with no autocorrect or smart quotes;
   - side-by-side Split view with scroll sync on tablets;
