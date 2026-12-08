@@ -41,7 +41,7 @@ Grab the installer for your platform from the
 
 | Platform | File | Notes |
 |---|---|---|
-| macOS 27 or later (Apple silicon) | `MDView-1.3.0.dmg` | Open the disk image and drag MDView to Applications |
+| macOS 27 or later (Apple silicon) | `MDView-1.4.0.dmg` | Open the disk image and drag MDView to Applications |
 | Windows 10/11 (64-bit) | `MDView-Setup-1.1.0-x64.exe` | Recommended for most PCs |
 | Windows on ARM | `MDView-Setup-1.1.0-arm64.exe` | Surface Pro X, Snapdragon laptops |
 | Windows (either) | `MDView-Setup-1.1.0.exe` | Universal installer, both architectures |
@@ -56,13 +56,14 @@ Grab the installer for your platform from the
 > scroll down and choose *Open Anyway*. You only need to do this once.
 
 After installing, `.md`, `.markdown`, `.mdx`, `.qmd` and `.rmd` files can be
-opened by double-clicking them.
+opened by double-clicking them (on the Mac: `.md`, `.markdown`, `.mdown`,
+`.mkdn` and `.mdx`).
 
 ---
 
 ## MDView for Mac
 
-Version 1.3.0 is a native macOS app, written from the ground up in SwiftUI.
+Version 1.4.0 is a native macOS app, written from the ground up in SwiftUI.
 It looks and behaves like the apps that ship with your Mac, and it is built to
 sit open all day: at idle it uses no CPU at all.
 
@@ -91,6 +92,8 @@ sit open all day: at idle it uses no CPU at all.
 - **Local images, video and audio** next to your document are shown; MDView
   asks once for permission to read the folder and remembers it. Media never
   plays or downloads until you press play
+- **Quick Look** — press Space on a Markdown file in Finder to see it
+  rendered, maths and diagrams included, without opening the app
 - **Drag and drop** a Markdown file anywhere in the window to open it
 - Asks before closing a window, closing a document or quitting with unsaved
   changes
@@ -122,6 +125,12 @@ engine loads only for documents that contain a diagram and draws diagrams as
 you scroll to them, off-screen blocks skip layout and paint, and file watching
 uses kernel events rather than polling. With a document open and nothing
 happening, MDView and its web content use no measurable CPU.
+
+<div align="center">
+<img src="screenshots/mac-reader.png" width="700" alt="MDView for Mac showing numbered equations and a callout">
+<br><br>
+<img src="screenshots/mac-quicklook.png" width="500" alt="Quick Look preview of a Markdown file in Finder">
+</div>
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 

@@ -126,6 +126,7 @@ tbody tr:nth-child(even) td { background: var(--pre-bg); }
 
 .mermaid { display: flex; justify-content: center; margin: 1.5em 0; }
 .katex-display { margin: 1.4em 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.katex .eqn-num::before { content: "(" attr(data-n) ")"; counter-increment: none; }
 pre, table, .mermaid, .katex-display, img { break-inside: avoid; }
 
 /* Copy button appears when hovering a code block, like in Xcode's documentation viewer. */
@@ -252,6 +253,3 @@ code, kbd, samp { font-family: "Roboto Mono", "Droid Sans Mono", ui-monospace, m
 /* No tap flash on links and buttons. */
 * { -webkit-tap-highlight-color: transparent; }
 body.printing { padding: 0 !important; }
-/* Equation numbers are CSS counters; content-visibility scopes counters to each block, which would
-   number every block's equations from (1). Blocks with numbered equations always lay out. */
-#content > *:has(.eqn-num) { content-visibility: visible; }

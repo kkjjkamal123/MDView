@@ -6,7 +6,7 @@ code look identical on both, and engine fixes land in both apps at once.
 
 ## Install
 
-Sideload `release/MDView-1.2.0.apk` (Android 8.0 or later, about 5 MB). It is signed with a debug key,
+Sideload `release/MDView-1.2.1.apk` (Android 8.0 or later, about 5 MB). It is signed with a debug key,
 so Android asks you to allow installs from the app you open it with. For the Play Store, sign it with
 a real upload key.
 

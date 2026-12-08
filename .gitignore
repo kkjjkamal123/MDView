@@ -10,3 +10,5 @@ MDView/
 MDView.xcodeproj/
 .claude/settings.local.json
 .claude/
+MDViewQuickLook/
+release/*.dmg

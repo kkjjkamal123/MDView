@@ -2,6 +2,30 @@
 
 All notable changes to MDView for Mac.
 
+## 1.4.0 (build 3) — 2026-12-08
+
+### New
+- **Quick Look**: press Space on a Markdown file in Finder to see it rendered
+  by MDView's engine — maths, diagrams, highlighted code, callouts and front
+  matter. The preview never loads anything from the network. Needs MDView in
+  the Applications folder.
+
+### Fixed
+- Numbered equations (`align`, `equation`, `gather`, …) were all numbered (1).
+  Numbers now run through the whole document and stay right while you edit.
+- Export as HTML started while a document with maths was still loading
+  exported the page as it was; it now waits for the document.
+- Opening a folder search result while the find bar's *Regular Expression*
+  option was on treated the search text as a pattern; it is now matched
+  literally, as in the folder search.
+
+### Performance
+- Opening a 200-section maths document with four diagrams costs about 0.9 s of
+  CPU in total (app and web content processes); idle afterwards stays at
+  0.0–0.1 % (measured over 30 s, same as 1.2.0).
+
+The Android app (1.2.1) shares the engine and gets the equation-numbering fix.
+
 ## 1.3.0 (build 2) — 2026-11-06
 
 ### New
