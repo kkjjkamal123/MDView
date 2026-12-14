@@ -2,6 +2,45 @@
 
 All notable changes to MDView for Mac.
 
+## 1.6.0 (build 5) — 2026-12-15
+
+### New
+- **Liquid Glass design.** The find bar, the "changed on disk" and image
+  access messages and the word count now float on glass at the bottom of the
+  document, so the page never jumps when they appear and its first lines stay
+  in view. The command palette floats over the window like Spotlight.
+- **New welcome screen** with four large actions, a Clear button for recent
+  documents and Remove from Recents on every recent item.
+- **Theme gallery in Settings**: each theme is a small page in its own
+  colours; click one to switch.
+- **About MDView** window with the version, release notes and website, and a
+  Help menu with the Feature Tour and Release Notes.
+- **New icon**: the ENTITY pixel "E" on a page with a folded corner.
+- **Folders come back**: a window reopens with the folder it had open, and
+  the Files list includes Markdown files in subfolders (with the subfolder
+  shown under each name), matching folder search.
+- Fluid spring animations throughout; with Reduce Motion on they become
+  simple fades. Glass follows Reduce Transparency.
+
+### Fixed
+- The command palette could show the previous results while you typed (the
+  list kept its old rows); results now always match the query, and pointing
+  at a row selects it.
+- Opening a recent document that was moved or deleted showed a bare error;
+  MDView now explains it and offers to remove it from the list or find the file.
+- Pressing ⌘F with the find bar already open now puts the cursor back in the
+  search field, and closing the find bar or the palette returns the keyboard
+  to the document, so the arrow keys and Space scroll again.
+
+### Performance
+- Opening a 200-section maths document with four diagrams costs about 1.2 s
+  of CPU in total (app and web content), against 1.3 s for 1.5.0; with the
+  document open and nothing happening, MDView stays at 0.0 % CPU (measured
+  over 60 s). The glass surfaces are static, so they add no idle work.
+
+The Android app (1.4.0) and the Windows and Linux app (1.3.0) get the new
+icon; on Linux the window now shows it too.
+
 ## 1.5.0 (build 4) — 2026-12-08
 
 ### New

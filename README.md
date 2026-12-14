@@ -41,12 +41,13 @@ Grab the installer for your platform from the
 
 | Platform | File | Notes |
 |---|---|---|
-| macOS 27 or later (Apple silicon) | `MDView-1.5.0.dmg` | Open the disk image and drag MDView to Applications |
-| Windows 10/11 (64-bit) | `MDView-Setup-1.2.0-x64.exe` | Recommended for most PCs |
-| Windows on ARM | `MDView-Setup-1.2.0-arm64.exe` | Surface Pro X, Snapdragon laptops |
-| Windows (either) | `MDView-Setup-1.2.0.exe` | Universal installer, both architectures |
-| Windows, no install | `MDView-Portable-1.2.0.exe` | Runs from a USB stick, writes no registry keys |
-| Linux (64-bit) | `mdview-1.2.0.tar.gz` | Extract and run `./mdview` |
+| macOS 27 or later (Apple silicon) | `MDView-1.6.0.dmg` | Open the disk image and drag MDView to Applications |
+| Windows 10/11 (64-bit) | `MDView-Setup-1.3.0-x64.exe` | Recommended for most PCs |
+| Windows on ARM | `MDView-Setup-1.3.0-arm64.exe` | Surface Pro X, Snapdragon laptops |
+| Windows (either) | `MDView-Setup-1.3.0.exe` | Universal installer, both architectures |
+| Windows, no install | `MDView-Portable-1.3.0.exe` | Runs from a USB stick, writes no registry keys |
+| Linux (64-bit) | `mdview-1.3.0.tar.gz` | Extract and run `./mdview` |
+| Android 8 or later | `MDView-1.4.0.apk` | Open the file on your phone to install |
 
 > **Windows SmartScreen** may warn on first run because the installer is not
 > code-signed with a paid certificate. Choose *More info → Run anyway*.
@@ -63,16 +64,23 @@ opened by double-clicking them (on the Mac: `.md`, `.markdown`, `.mdown`,
 
 ## MDView for Mac
 
-Version 1.5.0 is a native macOS app, written from the ground up in SwiftUI.
-It looks and behaves like the apps that ship with your Mac, and it is built to
-sit open all day: at idle it uses no CPU at all.
+Version 1.6.0 is a native macOS app, written from the ground up in SwiftUI
+and designed for Liquid Glass. It looks and behaves like the apps that ship
+with your Mac, and it is built to sit open all day: at idle it uses no CPU at
+all.
+
+- **Liquid Glass** — the find bar, messages and word count float on glass at
+  the foot of the page, the command palette floats over the window like
+  Spotlight, and every change moves with a gentle spring (a simple fade with
+  Reduce Motion)
 
 - **Native window** — standard title bar and toolbar, the document's icon in
   the title bar, and the familiar dot in the close button when there are
   unsaved changes
 - **Sidebar** with an outline that follows you as you scroll, a folder
-  browser with recent documents (shared by every window), and search across
-  every file in a folder
+  browser (subfolders included) with recent documents shared by every window,
+  and search across every file in a folder; each window reopens with its
+  document and folder
 - **Three layouts** — preview, editor, or both side by side, with the preview
   following the editor as you scroll
 - **Command palette** (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>P</kbd>) — type a few
@@ -85,8 +93,9 @@ sit open all day: at idle it uses no CPU at all.
 - **Live reload** — when another app saves the file, MDView updates at once;
   if you have unsaved edits it asks whether to reload or keep them
 - **Reading position** — each document reopens at the section you were reading
-- **Seven themes** — System, Light, Dark, Sepia, Nord, High Contrast and Terminal — plus
-  three typefaces and four page widths, in a standard Settings window
+- **Seven themes** — System, Light, Dark, Sepia, Nord, High Contrast and
+  Terminal, shown as a gallery of miniature pages in Settings — plus three
+  typefaces and four page widths
 - **Export as PDF** (paginated), **Export as HTML** (a single self-contained
   file with images, diagrams and maths embedded), **Print** and **Share**
 - **Local images, video and audio** next to your document are shown; MDView
@@ -127,7 +136,9 @@ uses kernel events rather than polling. With a document open and nothing
 happening, MDView and its web content use no measurable CPU.
 
 <div align="center">
-<img src="screenshots/mac-reader.png" width="700" alt="MDView for Mac showing numbered equations and a callout">
+<img src="screenshots/mac-reader.png" width="700" alt="MDView for Mac with the command palette floating on Liquid Glass">
+<br><br>
+<img src="screenshots/mac-find.png" width="700" alt="MDView for Mac with the find bar floating on glass at the foot of the page">
 <br><br>
 <img src="screenshots/mac-quicklook.png" width="500" alt="Quick Look preview of a Markdown file in Finder">
 </div>
@@ -325,5 +336,5 @@ you open links to, exactly as a web browser would show them.
 
 <div align="center">
 <br>
-<img src="screenshots/welcome.png" width="700" alt="MDView start screen">
+<img src="screenshots/welcome.png" width="700" alt="MDView for Mac welcome screen">
 </div>
